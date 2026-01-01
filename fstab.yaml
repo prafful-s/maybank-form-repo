@@ -1,9 +1,13 @@
 mountpoints:
   /:
 <<<<<<< HEAD
+<<<<<<< HEAD
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
 =======
     url: "https://author-p92105-e821341.adobeaemcloud.com/bin/franklin.delivery/Adobe-DemoPOC/maybank/main"
 >>>>>>> 626e26f (Add files via upload)
+=======
+    url: "https://author-p92105-e821341.adobeaemcloud.com/bin/franklin.delivery/prafful-s/maybank-form-repo/main"
+>>>>>>> ef191f3 (Update fstab.yaml)
     type: "markup"
     suffix: ".html"
